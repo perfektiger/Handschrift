@@ -14,6 +14,6 @@ ${t.skizzen.map(e=>`${r(e.farbe)} RG ${e.pfade.map(e=>f(e.d,e.b)).join(`
 `)}
 Q
 `:``}q 1 J 1 j ${r(c.tinte)} RG
-${t.pfade.map(e=>f(e.d,e.b)).join(`
+${t.pfade.map(e=>(e.zweit?`${r(c.tinte2)} RG `:``)+f(e.d,e.b)).join(`
 `)}
 Q`)))}return u.save()}export{i as schreibePdf};
